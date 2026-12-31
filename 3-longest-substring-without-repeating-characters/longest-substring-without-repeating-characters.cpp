@@ -4,7 +4,8 @@ public:
         int high = 0;
         int low = 0;
         int n = s.size();
-        int res = INT_MIN;
+        int res = 0
+        ;
         unordered_map<char,int>lengthOfLongestSubstring;
         for(high = 0; high <n ;high++)
         {
@@ -22,8 +23,6 @@ public:
             int len = high - low +1;
             res = max(res,len);       
         }
-       if(res==INT_MIN)
-       return 0;
-       return res;
+    return res;
     }
 };
